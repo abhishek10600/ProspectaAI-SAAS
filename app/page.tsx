@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import Navbar from "@/components/LandingPageComponents/Navbar";
+import Footer from "@/components/LandingPageComponents/Footer";
 
 export default function LandingPage() {
   return (
@@ -171,12 +172,7 @@ export default function LandingPage() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-white/10 wrapper">
-        <div className="container mx-auto flex h-14 items-center justify-between text-sm text-muted-foreground">
-          <span>© {new Date().getFullYear()} Outreach AI</span>
-          <span>Built for speed</span>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }
